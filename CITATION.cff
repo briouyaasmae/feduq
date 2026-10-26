@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript when using this research code."
+title: "Federated Calibration of Retrieval Decisions with Limited Local Supervision"
+type: software
+authors:
+  - family-names: Briouya
+    given-names: Asmae
+  - family-names: Briouya
+    given-names: Hasnae
+  - family-names: Choukri
+    given-names: Ali
+  - family-names: Mzili
+    given-names: Toufik

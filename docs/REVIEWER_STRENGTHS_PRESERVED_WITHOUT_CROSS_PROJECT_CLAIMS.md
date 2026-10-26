@@ -1,0 +1,7 @@
+# Systems context preserved without new algorithm claims
+
+The historical prototype combined a low-label calibration motivation, a retrieval-action interface, and an optional external priority flag. This repository's **methodological question** is narrower: can a bounded message from peers help a receiver estimate retrieval benefit when locally judged examples are scarce, and do any gains survive equal-action-budget controls?
+
+The supported contribution is **message utility and limited private-statistic sharing**, not a new general retrieval-performance predictor, adaptive route-selection algorithm or clinical screening classifier. The historical priority-flag counts retained in the journal supplement are source-dependent provenance, **not** an independent detector benchmark, clinical safety validation, quantization/compression study, or a federated improvement. The existing controlled Flower exercise documents message exchange only; it does not establish resilience to real network faults or multisite deployment. Historical energy readings are not newly reproduced. A nonfederated executed-serving study measures different physical actions and does not establish a private-federation advantage.
+
+The numerical claims in this repository are intentionally restricted to their own protocols and result archives, including unfavorable baseline and transfer findings. Manuscript materials are maintained separately, and publication of this source snapshot remains pending coauthor licensing and data-rights approval.

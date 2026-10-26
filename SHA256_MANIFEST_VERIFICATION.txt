@@ -1,0 +1,4 @@
+FedUQ-Router source-only repository (26 October 2026 post-audit release).
+The SHA256 file manifest lists every repository file except itself.
+The notice and manifest must be regenerated together after any file changes.
+Notebook source-only checks are not a claim that external datasets or private traces are distributable.

@@ -1,0 +1,3 @@
+contrast,client_equal_MSE_decrease,favorable_of_eight,exact_2s_p,paper_equal_MSE_decrease_sensitivity,paper_favorable_of_400,holm_p
+DP aligned versus local only,-0.0010022340455312032,2,0.046875,-0.0006206778426690846,167,0.09375
+DP aligned versus bin-permuted private messages,0.0006068889505601218,5,0.3671875,0.0012484918841367842,225,0.3671875

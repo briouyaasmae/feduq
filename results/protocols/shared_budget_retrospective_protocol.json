@@ -1,0 +1,24 @@
+{
+  "study": "FedUQ archived October 14 controller: matched shared-reranking-budget sensitivity",
+  "date": "2026-10-23",
+  "scope": "Retrospective sensitivity analysis of historically explored data; NOT a prospective preregistration or original-v6 reproduction.",
+  "source_datasets": ["CounselChat", "MentalChat16K", "Merged"],
+  "seeds": [42, 123, 777, 999, 2024],
+  "budget_definition": "Exactly floor(fraction * number_of_queries) cross-encoder rerank actions per dataset/seed, shared across 10 simulated clients. Each rerank substitutes the saved AlwaysVerifiedRerank outcome for saved AdaptiveK_noUQ outcome; no novel retrieval execution.",
+  "budgets": [0.0, 0.1, 0.25, 0.5, 0.75, 1.0],
+  "primary_budget": 0.25,
+  "primary_comparison": "manuscript_n30_dp_peer_excluding_self minus local_only for mean nDCG@10, three source means of five seeds (source-equal)",
+  "secondary_comparisons": [
+    "manuscript_n30_dp_peer_excluding_self minus uncalibrated_high_width",
+    "manuscript_n30_dp_peer_excluding_self minus manuscript_n30_dp_self_only",
+    "manuscript_n30_dp_including_self minus local_only",
+    "archived_fixedhalf_dp minus local_only",
+    "uncalibrated_low_width (exploratory orientation sensitivity) minus uncalibrated_high_width"
+  ],
+  "routing_score": "For high-width policies, prioritize larger U_B250 minus corresponding per-client threshold. Exact deterministic tie-break uses SHA256 of seed,dataset,client,qid_hash. For low-width comparator use -U_B250. No target relevance labels in selection.",
+  "primary_p_value": "two-sided exact signflip on three source effects after averaging five seeds, p-floor = 0.25 for all nonzero 3-source unanimous effects",
+  "control_notes": "own-client shared-percentile DP as self-only comparator; public high-width U control; budget-matched client-local priorities; optional oracle from heldout grade is labeled unattainable diagnostic only",
+  "privacy_note": "Reuse saved historical noisy releases; no new or composed DP mechanism; do not claim whole-system DP.",
+  "historical_scope": "October archived verified route truly uses reranker; original submitted v6 tiers were RRF smoothing variants. Executed archived lambda was fixed 0.5 while manuscript describes n_val/30. Results cannot be relabeled original v6.",
+  "confounding_warning": "For global budget and fixed lambda=0.5, a common global prior cancels from rank order; any action difference vs local-only reflects rescaling local threshold, not informative peer values. Per-client matched budgets are algebraically invariant to any scalar threshold shift."
+}

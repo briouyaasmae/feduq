@@ -1,0 +1,22 @@
+{
+  "role": "post-hoc, exploratory, not part of F15 four-test family",
+  "single_release_epsilon": 4.0,
+  "number_of_source_groups": 8,
+  "seeds": [
+    17,
+    23,
+    41,
+    59,
+    83
+  ],
+  "mse_equal_source": {
+    "public_ridge_mse": 0.17667390862985338,
+    "local_only_mse": 0.17251600609753664,
+    "aligned_dp_mse": 0.14913931745085976,
+    "dp_pooled_constant_mse": 0.14338441456872544,
+    "nonprivate_mean_donor_gain_mse": 0.13898218428728287
+  },
+  "contrast_dp_constant_minus_aligned": -0.005754902882134316,
+  "data_reuse": "F15 public query counterfactuals and already released DP messages; no new privacy draw",
+  "important_scope": "constructive new comparator after observing F15 results; cannot be called preregistered or independent confirmation"
+}

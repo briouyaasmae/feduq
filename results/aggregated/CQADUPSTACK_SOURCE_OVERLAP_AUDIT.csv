@@ -1,0 +1,11 @@
+subforum,was_in_earlier_eight_subforum_calibration,in_direct_scalar_evaluation,in_later_conditional_rebuild,matched_query_id_rows_across_scalar_and_conditional,equal_question_sha256_rows,interpretation
+english,True,True,True,400,22,Cross-protocol IDs alone do not prove identical question text; do not use as independent replication.
+gaming,True,True,True,400,6,Cross-protocol IDs alone do not prove identical question text; do not use as independent replication.
+gis,True,True,True,400,16,Cross-protocol IDs alone do not prove identical question text; do not use as independent replication.
+mathematica,True,True,True,400,11,Cross-protocol IDs alone do not prove identical question text; do not use as independent replication.
+physics,True,True,True,400,7,Cross-protocol IDs alone do not prove identical question text; do not use as independent replication.
+programmers,True,True,True,400,3,Cross-protocol IDs alone do not prove identical question text; do not use as independent replication.
+stats,False,False,True,400,11,Cross-protocol IDs alone do not prove identical question text; do not use as independent replication.
+tex,True,True,True,400,38,Cross-protocol IDs alone do not prove identical question text; do not use as independent replication.
+unix,True,True,True,400,48,Cross-protocol IDs alone do not prove identical question text; do not use as independent replication.
+webmasters,False,True,True,400,17,Cross-protocol IDs alone do not prove identical question text; do not use as independent replication.

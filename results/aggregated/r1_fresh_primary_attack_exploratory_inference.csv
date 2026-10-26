@@ -1,0 +1,5 @@
+aggregator,attack,n_independent_sources,mean_delta_ndcg10,exact_two_sided_signflip_p,source_bootstrap_95ci_low,source_bootstrap_95ci_high
+weighted,largest_to_zero,5,-0.00405391907659,0.0625,-0.00710737637313,-0.00138619756823
+weighted,largest_to_max,5,0.00162732427813,0.0625,0.000789600431728,0.00260902115136
+median,largest_to_zero,5,-0.00130989518667,0.0625,-0.00293057636977,-0.000250679290971
+median,largest_to_max,5,0.00162165688621,0.0625,0.000617672518089,0.00273852918404

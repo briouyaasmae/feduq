@@ -1,0 +1,22 @@
+{
+  "epsilon": 4.0,
+  "lambdas": [
+    0.05,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "name": "threshold_routing_utility",
+  "primary_family": [
+    "scalar_minus_local_only",
+    "scalar_minus_aligned_bin",
+    "scalar_minus_always_dense",
+    "scalar_minus_always_bm25"
+  ],
+  "primary_lambda": 0.1,
+  "rule": "call dense iff predicted gain > lambda",
+  "status": "development analysis on previously examined sources (family corrected after a test run revealed missing trivial comparators)",
+  "test": "exact sign-flip over 8 sources, Holm over 4",
+  "utility": "nDCG@10 - lambda * dense_call_rate",
+  "written_before_outcomes": false
+}

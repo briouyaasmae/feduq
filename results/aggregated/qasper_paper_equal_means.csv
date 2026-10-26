@@ -1,0 +1,6 @@
+method,paper_equal_MSE
+local_no_peer,0.1331684408303664
+dp_aligned,0.13378911867303547
+dp_bin_permuted,0.13503761055717228
+public_ridge,0.13212318684968813
+nonprivate_reference,0.13314572306359962

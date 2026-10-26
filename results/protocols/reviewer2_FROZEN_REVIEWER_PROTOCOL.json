@@ -1,0 +1,80 @@
+{
+  "client": "One source dataset = one simulated client; leave-one-source-out donor calibration",
+  "data_sources": [
+    "arguana",
+    "counselchat",
+    "mentalchat16k",
+    "nfcorpus",
+    "scidocs",
+    "scifact",
+    "squad"
+  ],
+  "donor_profiles": {
+    "balanced": [
+      80,
+      80,
+      80,
+      80,
+      80,
+      80
+    ],
+    "severe_imbalance": [
+      8,
+      12,
+      16,
+      40,
+      120,
+      200
+    ]
+  },
+  "dp_main": {
+    "R_public": 0.1,
+    "allocation": "single ideal Laplace mean-plus-percentile pair, postprocessed into [0,R]",
+    "composition": "all repeated releases on overlapping records compose; epsilon=4 never covers whole sweep",
+    "epsilon_mean": 2,
+    "epsilon_percentile": 2,
+    "epsilon_total_per_one_pair": 4,
+    "mean_sensitivity": "R/n",
+    "neighbor": "replace one clipped per-query dense-score width in a fixed-size client data set",
+    "percentile_sensitivity": "R",
+    "sizes_and_membership": "treated as public; not DP protected"
+  },
+  "evidence": "Previous author-generated query-level numerical retrieval traces; within-benchmark reanalysis; not independent replication",
+  "inference": "mean over seeds per source, then exact two-sided paired source sign-flip; Holm for two contrasts",
+  "local_global_lambda": "n_local / (n_local + 20)",
+  "local_train_rows": 5,
+  "main_seed_list": [
+    17,
+    23,
+    41,
+    59,
+    83
+  ],
+  "method_list": [
+    "local",
+    "size_weighted",
+    "unweighted",
+    "median",
+    "trimmed_20",
+    "huber",
+    "source_aware",
+    "fixed_rrf10",
+    "fixed_rrf60"
+  ],
+  "no_test_driven_tuning": true,
+  "note": "RRF10 and RRF60 are smoothing constants over the SAME BM25+dense inputs; no physical cost difference",
+  "original_direction": "high_width -> RRF60",
+  "primary_contrasts": [
+    "median minus size_weighted",
+    "size_weighted minus local"
+  ],
+  "qpp_failure_definition": "hit_dense == 0 (not clinical safety and not answer unfaithfulness)",
+  "secondary_epsilon_values": [
+    1.0,
+    8.0,
+    "no_noise"
+  ],
+  "split": "Per-source and per-seed SHA256 50% train / 15% dev / 35% heldout, plus query-hash cross-source deduplication",
+  "study": "Reviewer2_original_post_dense_width_aggregator_stress",
+  "threshold_percentile": 0.75
+}

@@ -1,0 +1,9 @@
+contrast,delta_success5,two_sided_site_p,sites_improved,mean_binary_ndcg10_note,holm_adjusted_secondary_family_p
+fed_safe - local5,0.0007291205277002554,0.375,3,see EQUAL_DOMAIN_POLICY_METRICS.csv,1.0
+fed_safe - bm25_nqc_proxy,-0.01749150338915455,0.0625,0,see EQUAL_DOMAIN_POLICY_METRICS.csv,0.5
+fed_safe - bm25_margin,-0.00756556464788023,0.3125,2,see EQUAL_DOMAIN_POLICY_METRICS.csv,1.0
+fed_safe - fed_no_fallback,0.0016670989435508266,0.6875,3,see EQUAL_DOMAIN_POLICY_METRICS.csv,1.0
+fed_safe - fed_uniform,-0.0010824873437598082,0.5625,1,see EQUAL_DOMAIN_POLICY_METRICS.csv,1.0
+fed_safe - permuted_peer,-0.0015023542126257228,0.5625,2,see EQUAL_DOMAIN_POLICY_METRICS.csv,1.0
+fed_safe - nonprivate_peer,-0.0031729564090632765,0.125,0,see EQUAL_DOMAIN_POLICY_METRICS.csv,0.875
+fed_safe - private_scalar,0.0007291205277002554,0.375,3,see EQUAL_DOMAIN_POLICY_METRICS.csv,1.0

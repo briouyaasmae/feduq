@@ -1,0 +1,96 @@
+{
+  "analysis_plan": {
+    "B_primary": {
+      "family": [
+        "scalar_minus_aligned_bin",
+        "scalar_minus_local_only",
+        "scalar_minus_pooled_bin_nogate"
+      ],
+      "metric": "equal-source MSE of gain prediction",
+      "test": "exact sign-flip over sources, Holm over 3"
+    },
+    "descriptive": [
+      "quota routing vs BM25-margin/random/oracle",
+      "epsilon sweep",
+      "central non-private reference"
+    ],
+    "threshold_primary": {
+      "family": [
+        "scalar_minus_local_only",
+        "scalar_minus_aligned_bin",
+        "scalar_minus_always_dense",
+        "scalar_minus_always_bm25"
+      ],
+      "lambda": 0.1,
+      "metric": "nDCG@10 - lambda*dense_call_rate",
+      "test": "exact sign-flip over sources, Holm over 4"
+    }
+  },
+  "candidate_sources": [
+    "english",
+    "gaming",
+    "gis",
+    "mathematica",
+    "physics",
+    "programmers",
+    "stats",
+    "tex",
+    "unix",
+    "webmasters"
+  ],
+  "corpus_selection": "all gold documents of selected queries + other documents ordered by sha256('d|'+id) until max_docs; the query's own thread is never ranked",
+  "dataset": "BEIR CQADupStack (test qrels)",
+  "development_order_by_hash": [
+    "stats",
+    "tex",
+    "gis",
+    "physics",
+    "programmers",
+    "unix",
+    "webmasters",
+    "gaming",
+    "mathematica",
+    "english"
+  ],
+  "development_source_rule": "first candidate, ordered by sha256('dev-source-v1|'+name), that passes the gates; it trains the public model only and is NOT a test receiver",
+  "download_url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/cqadupstack.zip",
+  "encoder_max_seq_length": 256,
+  "epsilon": 4.0,
+  "excluded_already_used": [
+    "android",
+    "wordpress"
+  ],
+  "expected_md5": "4e41456d7df8ee7760a7f866133bda78",
+  "features": [
+    "bm25_top1",
+    "bm25_margin",
+    "bm25_std10",
+    "bm25_nqc",
+    "query_length",
+    "bm25_top3gap"
+  ],
+  "gates": {
+    "min_queries": 120,
+    "min_subject_groups": 16,
+    "min_target_sources": 8
+  },
+  "locked_before_download_utc": "2026-10-21T09:58:04Z",
+  "max_docs_per_source": 3000,
+  "max_queries_per_source": 400,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "noise_reps": 100,
+  "privacy_scope": "ideal Laplace mechanism for the released scalar/bin vectors; finite-precision DP and whole-pipeline privacy not certified",
+  "query_selection": "queries with >=1 positive test qrel whose document is in the corpus; ordered by sha256('q|'+id'); first max_queries",
+  "seeds": [
+    17,
+    23,
+    41,
+    59,
+    83
+  ],
+  "study": "Block C confirmation sources: CQADupStack subforums not used in the manuscript",
+  "subject_rule": "connected components of the query-gold-document graph (queries sharing a gold document share a subject group)",
+  "success_rule": "a result counts as confirmed only if its Holm-adjusted p < 0.05 AND the direction matches the development finding; anything else is reported as not confirmed",
+  "topk": 10
+}

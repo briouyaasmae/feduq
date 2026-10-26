@@ -1,0 +1,4 @@
+dataset,total_client_seed_combinations,global_prior_zero_clients,potentially_global_clients,mean_n_val,min_n_val,max_n_val,percent_zero_global_influence,n_heldout_query_seed_decisions,n_action_switched_vs_local,heldout_queries_in_capped_clients
+CounselChat,50,1,49,13.62,1,31,2,700,148,28
+MentalChat16K,50,1,49,13.62,1,31,2,720,136,31
+Merged,50,42,8,41.52,16,67,84,2099,27,1908

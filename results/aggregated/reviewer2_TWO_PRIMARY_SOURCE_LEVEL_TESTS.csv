@@ -1,0 +1,3 @@
+contrast,n_independent_sources,mean_source_diff,exact_two_sided_p,bootstrap_95_lower,bootstrap_95_upper,positive_sources,negative_sources,ties,holm_adjusted_p
+median minus size_weighted,7,-0.0038754556880950643,0.140625,-0.011106561295936937,-1.5973082372011126e-06,2,5,0,0.28125
+size_weighted minus local,7,0.002750894184269365,0.53125,-0.003356644136627172,0.010725867603900058,5,2,0,0.53125

@@ -1,0 +1,8 @@
+family,contrast,delta,source_count,raw_p,source_favorable,Holm_p
+MSE,scalar_minus_aligned_bin,-0.0019023825285855876,9,0.00390625,9,0.01171875
+MSE,scalar_minus_local_only,-0.0015489892882525782,9,0.0859375,7,0.0859375
+MSE,scalar_minus_pooled_bin_nogate,-0.0010968122778462269,9,0.00390625,9,0.01171875
+Utility,scalar_minus_local_only,-0.0035139901283315713,9,0.02734375,1,0.0546875
+Utility,scalar_minus_aligned_bin,-0.000327422616913363,9,0.6875,4,0.6875
+Utility,scalar_minus_always_dense,0.019351793590803426,9,0.00390625,9,0.015625
+Utility,scalar_minus_always_bm25,0.10662120537013046,9,0.00390625,9,0.015625

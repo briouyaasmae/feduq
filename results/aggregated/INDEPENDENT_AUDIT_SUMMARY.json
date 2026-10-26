@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-21",
+  "n_target_subforums": 9,
+  "new_targets": [
+    "english",
+    "gaming",
+    "gis",
+    "mathematica",
+    "physics",
+    "programmers",
+    "tex",
+    "unix",
+    "webmasters"
+  ],
+  "development": "stats",
+  "queries_per_target": 400,
+  "docs_per_target": 3000,
+  "relevance_conditioned_candidate_pool": true,
+  "MSE_comparison_complete_confirmed": false,
+  "threshold_complete_confirmed": false,
+  "source_unit_paired_signflip_verified": true,
+  "fixed_quota_source_equal_local_only": 0.6262336946029428,
+  "fixed_quota_source_equal_scalar": 0.6262336946029428,
+  "threshold_local_only": 0.5870089092865618,
+  "threshold_scalar": 0.58349491915823,
+  "single_release_dp_only": true,
+  "concurrent_or_repeated_release_composition_not_certified": true
+}

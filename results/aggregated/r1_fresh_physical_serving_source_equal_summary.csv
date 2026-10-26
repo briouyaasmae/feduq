@@ -1,0 +1,5 @@
+policy,source_equal_ndcg10,source_equal_serving_ms,source_equal_rerank_fraction,source_equal_cross_encoder_pairs
+always_rerank,0.539119739549,61.461899,1,20
+hybrid_only,0.512551719833,13.6875704125,0,0
+low_width_25,0.503793710767,25.6894283458,0.25,5
+random_25,0.516420764223,25.6221519333,0.25,5

@@ -1,0 +1,5 @@
+family,contrast,a,b,mean_diff_a_minus_b,units_a_lower,n_units,p_raw,p_holm
+C_threshold_primary_lambda0.10,scalar_minus_local_only,u_scalar,u_local_only,-0.0035139901283315652,8,9,0.02734375,0.0546875
+C_threshold_primary_lambda0.10,scalar_minus_aligned_bin,u_scalar,u_aligned_bin,-0.0003274226169133569,5,9,0.6875,0.6875
+C_threshold_primary_lambda0.10,scalar_minus_always_dense,u_scalar,always_dense,0.01935179359080343,0,9,0.00390625,0.015625
+C_threshold_primary_lambda0.10,scalar_minus_always_bm25,u_scalar,always_bm25,0.10662120537013046,0,9,0.00390625,0.015625

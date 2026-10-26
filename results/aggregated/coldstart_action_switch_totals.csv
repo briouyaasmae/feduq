@@ -1,0 +1,3 @@
+dataset,switches,added_dense,removed_dense,beneficial_added,harmful_added,beneficial_removed,harmful_removed
+CQADupStack,3238,1619,1619,959,155,235,542
+MedQuAD,3062,1531,1531,745,247,279,619

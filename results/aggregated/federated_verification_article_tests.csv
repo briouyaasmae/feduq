@@ -1,0 +1,9 @@
+contrast,comparator,equal_site_mean_delta,article_clusters,one_sided_block_signflip_p_mc,two_sided_block_signflip_p_mc,article_bootstrap_95_lo,article_bootstrap_95_hi,block_mc_draws,co_primary,holm_one_sided_block_primary,holm_two_sided_block_secondary
+CO-PRIMARY: DP Fed versus train-only-CV strong local five,local_cv5,0.0253645139013171,35,0.09071909280907191,0.18267817321826782,-0.009416279979169384,0.0629331741890733,100000,True,0.18143818561814382,
+CO-PRIMARY: DP Fed versus strongest historical TF-IDF missingness heuristic,unsup_tfidf_missing,0.005745314289283264,35,0.3400565994340057,0.6740932590674094,-0.020295779577957015,0.03152495786370247,100000,True,0.3400565994340057,
+secondary: versus combined unsupervised lexical ensemble,unsup_lexical_ensemble,0.005943584079080939,35,0.2916570834291657,0.5817841821581784,-0.015303054237964629,0.026153348242222846,100000,False,,1.0
+secondary diagnostic: vs historical 22-step local baseline,local_legacy_fixed5,0.025324694696349494,35,0.0961490385096149,0.1909680903190968,-0.009170507392920028,0.06219130818631584,100000,False,,1.0
+secondary: vs private-only shuffled donor labels,dp_shuffled_private_local5,0.03507773864528817,35,0.08512914870851292,0.16866831331686682,-0.012138921236814698,0.08447353897866541,100000,False,,1.0
+secondary: vs private-only nonprivate FedSGD,nonprivate_fed_private_local5,-0.003628046885202736,35,0.8816511834881651,0.23986760132398677,-0.00952664741988565,0.0021178076944508815,100000,False,,1.0
+secondary stress: vs public anchor + five labels,public_anchor_local5,-0.006755859864340267,35,0.5676143238567615,0.8594514054859451,-0.07562469809823008,0.06622501278164278,100000,False,,1.0
+secondary stress: vs public-anchor-initialized DP FedSGD,dp_fed_local5,-0.006922034625602609,35,0.5771342286577135,0.8487715122848771,-0.07407342826815112,0.06057790138635945,100000,False,,1.0

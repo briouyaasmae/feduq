@@ -1,0 +1,14 @@
+experiment,dataset,column_or_policy,manuscript_precision_reference,calculated_source_mean,absolute_difference,weighting
+Direct scalar fixed quota,CQADupStack,q_local_only,0.626234,0.6262336946029428,3.0539705719867527e-07,9 equally weighted subforums
+Direct scalar fixed quota,CQADupStack,q_scalar,0.626234,0.6262336946029428,3.0539705719867527e-07,9 equally weighted subforums
+Direct scalar fixed quota,CQADupStack,bm25_margin,0.615515,0.6155146789841137,3.2101588631761047e-07,9 equally weighted subforums
+Direct scalar fixed quota,CQADupStack,random_50,0.570508,0.5705084196777632,4.196777632081705e-07,9 equally weighted subforums
+Query-conditional retrieval,CQADupStack,fed_private,0.622384,0.6223835853388454,4.146611546351764e-07,nine equal source means
+Query-conditional retrieval,CQADupStack,bm25_ensemble_3,0.618891,0.6188912176874751,2.1768747515693576e-07,nine equal source means
+Multilingual full-corpus,MIRACL,fed_private,0.271925,0.2719252002049332,2.0020493324279798e-07,eight equal languages
+Multilingual full-corpus,MIRACL,bm25_ensemble_3,0.277076,0.2770760407414046,4.0741404583322094e-08,eight equal languages
+English full corpus,LoTTE,fed_safe,0.621491,0.6214907666293131,2.333706868862251e-07,five equally weighted domains
+English full corpus,LoTTE,bm25_ensemble_3,0.638309,0.638309220346575,2.2034657498615218e-07,five equally weighted domains
+Federated answerability,SQuAD 2.0,dp_fed_private_local5,0.293637,0.2936365712049544,4.287950455816869e-07,eight equal synthetic query-intent sites
+Federated answerability,SQuAD 2.0,local_cv5,0.268272,0.2682720573036373,5.730363727973753e-08,eight equal synthetic query-intent sites
+Federated answerability,SQuAD 2.0,unsup_tfidf_missing,0.287891,0.2878912569156711,2.5691567107077873e-07,eight equal synthetic query-intent sites

@@ -1,0 +1,4 @@
+family,contrast,a,b,mean_diff_a_minus_b,units_a_lower,n_units,p_raw,p_holm
+C_primary,scalar_minus_aligned_bin,scalar,aligned_bin,-0.0019023825285855954,9,9,0.00390625,0.01171875
+C_primary,scalar_minus_local_only,scalar,local_only,-0.0015489892882525782,7,9,0.0859375,0.0859375
+C_primary,scalar_minus_pooled_bin_nogate,scalar,pooled_bin_nogate,-0.0010968122778462301,9,9,0.00390625,0.01171875

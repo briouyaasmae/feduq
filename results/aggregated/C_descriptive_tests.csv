@@ -1,0 +1,5 @@
+family,contrast,a,b,mean_diff_a_minus_b,units_a_lower,n_units,p_raw,p_holm
+C_descriptive_not_in_family,scalar_signflip_minus_scalar,scalar_signflip,scalar,0.006606971384585002,0,9,0.00390625,
+C_descriptive_not_in_family,scalar_minus_nonprivate,scalar,nonprivate_mean,7.989723022298735e-05,4,9,0.32421875,
+C_descriptive_not_in_family,scalar_minus_central_resid,scalar,central_resid,-0.001172850975125192,8,9,0.0078125,
+C_descriptive_not_in_family,central_resid_minus_local_only,central_resid,local_only,-0.0003761383131273863,6,9,0.703125,

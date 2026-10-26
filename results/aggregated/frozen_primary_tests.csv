@@ -1,0 +1,5 @@
+comparison,effect,p_exact,source_wins,source_families,method_candidate,control,recalc_holm,holm_adjusted_p
+low_label_calibration_vs_no_peer,0.023376688646676892,0.0078125,8,8,dp_private_peer,local_bin_no_peers,0.03125,0.03125
+low_label_calibration_vs_shuffled_DP,0.00218035835487554,0.015625,7,8,dp_private_peer,dp_shuffled_peer,0.046875,0.046875
+incremental_policy_vs_BM25_margin,0.0,1.0,0,8,anchored_dp_private,bm25_margin,1.0,1.0
+incremental_policy_vs_local_ridge,0.008545177741197202,0.1796875,4,8,anchored_dp_private,local_ridge_or_public_fallback,0.359375,0.359375

@@ -1,0 +1,54 @@
+{
+  "adjacency": "replace one calibration record; residual clipped to [-1,1]",
+  "bin_release": {
+    "L1_sensitivity_each": 2,
+    "eps_split": "eps/2 each",
+    "laplace_scale_each": "4/eps",
+    "vectors": [
+      "counts",
+      "residual_sums"
+    ]
+  },
+  "date": "2026-10-21",
+  "epsilon_grid": [
+    0.5,
+    1.0,
+    2.0,
+    4.0,
+    8.0
+  ],
+  "finite_precision_dp": "not certified",
+  "local_labels": 1,
+  "name": "direct_scalar_release_vs_3bin_matched_epsilon",
+  "noise_reps": 100,
+  "pooling": {
+    "noise_z": 1.96,
+    "peer_shrinkage": 12.0,
+    "reliability": "N/(N+k)*N/(N+z*sd)",
+    "sd": "sqrt(2*donors)*scale"
+  },
+  "primary_epsilon": 4.0,
+  "primary_family": [
+    "scalar_minus_aligned_bin",
+    "scalar_minus_local_only",
+    "scalar_minus_pooled_bin_nogate"
+  ],
+  "scalar_release": {
+    "L1_sensitivity": 2,
+    "count": "public, not released",
+    "gate": "none",
+    "laplace_scale": "2/eps",
+    "statistic": "sum of clipped residuals over n_d=public peer_labels"
+  },
+  "seeds": [
+    17,
+    23,
+    41,
+    59,
+    83
+  ],
+  "status": "development analysis on previously examined sources; confirmatory only when run on sources listed before outcomes (block C)",
+  "test": "exact two-sided sign-flip over units; Holm across the primary family",
+  "unit": "source group; seeds and noise reps averaged within unit",
+  "written_before_outcomes": true
+}

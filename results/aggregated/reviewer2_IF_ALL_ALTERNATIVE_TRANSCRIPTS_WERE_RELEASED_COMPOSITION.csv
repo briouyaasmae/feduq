@@ -1,0 +1,8 @@
+donor,releases_in_analysis,nonprivate_exposures,composed_finite_epsilon,combined_privacy_epsilon_if_all_transmitted,interpretation
+arguana,150,30,510.0,inf,"This is a research sweep, not a single epsilon-4 deployment"
+counselchat,150,30,510.0,inf,"This is a research sweep, not a single epsilon-4 deployment"
+mentalchat16k,150,30,510.0,inf,"This is a research sweep, not a single epsilon-4 deployment"
+nfcorpus,150,30,510.0,inf,"This is a research sweep, not a single epsilon-4 deployment"
+scidocs,150,30,510.0,inf,"This is a research sweep, not a single epsilon-4 deployment"
+scifact,150,30,510.0,inf,"This is a research sweep, not a single epsilon-4 deployment"
+squad,150,30,510.0,inf,"This is a research sweep, not a single epsilon-4 deployment"

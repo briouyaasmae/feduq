@@ -1,0 +1,6 @@
+source,archive_md5,full_corpus_docs,all_official_queries,positive_qrel_queries,selected_test_query_pool,doc_text_max_chars
+scifact,5f7d1de60b170fc8027bb7898e2efca1,5183,1109,300,250,3500
+nfcorpus,a89dba18a62ef92f7d323ec890a0d38d,3633,3237,323,250,3500
+arguana,8ad3e3c2a5867cdced806d6503f29b99,8674,1406,1406,250,3500
+scidocs,38121350fc3a4d2f48850f6aff52e4a9,25657,1000,1000,250,3500
+fiqa,17918ed23cd04fb15047f73e6c3bd9d9,57638,6648,648,250,3500

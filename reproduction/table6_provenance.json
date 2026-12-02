@@ -2,7 +2,7 @@
   "notebook": "notebooks/current/08_query_conditional_retrieval.ipynb",
   "notebook_sha256": "66151cd02dc58bb7bbd2b905833541e087128a110bcb1d36cae3b46fc03dd9d7",
   "code_sha256": "9217ab55b9df0720c3dadb3eb9e52df97127f32ce3e0d942e58d77898a19708c",
-  "source_revision": "Public v1.0.1 release, commit 24fe2e922a2e6c90d5a25ed8376ea8f61870a77b; original experiment files identified by the notebook and code SHA-256 fields",
+  "source_revision": "Public v1.0.2 release, doi:10.5281/zenodo.24752607; original experiment files identified by the notebook and code SHA-256 fields",
   "configuration": {
     "version": "FedUQ private conditional transfer REAL-SOURCES-FROM-SCRATCH 2026-10-21",
     "seeds": [

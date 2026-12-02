@@ -4,7 +4,7 @@ Research code for **Federated Calibration of Retrieval Decisions with Limited Lo
 
 FedUQ studies whether bounded peer-calibration statistics help retrieval services with few local relevance judgments. The experiments distinguish a historical post-dense uncertainty controller, a supervised pre-dense retrieval policy, and separate transfer and answerability studies.
 
-**Archived software:** [v1.0.1](https://doi.org/10.5281/zenodo.24752596) · [All versions](https://doi.org/10.5281/zenodo.24752234) · [Apache-2.0](LICENSE).
+**Archived software:** [v1.0.2](https://doi.org/10.5281/zenodo.24752607) · [All versions](https://doi.org/10.5281/zenodo.24752234) · [Apache-2.0](LICENSE).
 
 ## Reproduce Table 6
 
@@ -43,6 +43,6 @@ Raw corpora, model checkpoints and query-level result archives are not distribut
 
 ## Citation and license
 
-Use [CITATION.cff](CITATION.cff) to cite the archived software version. The version-specific DOI is **10.5281/zenodo.24752596**.
+Use [CITATION.cff](CITATION.cff) to cite the archived software version. The version-specific DOI is **10.5281/zenodo.24752607**.
 
 Original project software and accompanying original documentation are licensed under [Apache-2.0](LICENSE). See [NOTICE](NOTICE) and [license scope](docs/LICENSING.md). External datasets, models and dependencies retain their own terms.

@@ -1,7 +1,0 @@
-# Measured physical-serving feasibility (executed 23 October 2026)
-
-Notebook: `18_physical_tiers_measured_latency_SCIFACT_SPLIT_FIXED.ipynb` (SciFact's available training split is used as the development ID reference; NFCorpus uses development IDs; test labels are held out until decisions are frozen).
-
-**Real Kaggle T4 execution completed** on deterministic 120-query official-test subsets of BEIR SciFact and NFCorpus. Each 25% reranking arm actually reranked 30/120 queries per source. Equal-source mean measured query-serving-path time: 63.00 ms low-width-first versus 134.45 ms always rerank; 53.14% lower. Quality nDCG@10: 0.5107 versus 0.5260; matched random 25%: 0.5127, slightly better than low-width first. BM25-only: 0.4783 nDCG and 13.36 ms/query; hybrid-only: 0.5056 and 37.45 ms/query. Full protocol, stage timings, actions, summary, and checksums are in `results/physical_tiers_20261023/`.
-
-**Scope:** separate, non-federated feasibility demonstration with BM25, hybrid lexical+dense and neural cross-encoder. Not original FedUQ RRF-only v6, not factual verification, DP, clinical/answer safety, learned width-routing superiority, or production end-to-end savings. Width orientation selected after prior source inspection, test collections reused in broader research, one seed and machine. Excludes indexing, model loading, global-batch scheduling and offline full potential-outcome construction. Random 25% allocation is the stronger equal-budget quality baseline on average.

@@ -1,3 +1,0 @@
-# Journal manuscript redline provenance
-
-The separate journal submission bundle contains (1) the original TeX preserved byte-for-byte with SHA-256 `94cb2c77ee7028df4c6a95562c2dea3cf92b090ca0f990be4f51765148ee1713`, (2) the clean revised source, (3) the raw output of the official `latexdiff` command against the original, and (4) a readable redline compiled in standalone article mode, with all retired original display environments represented by their deleted captions rather than interleaved across unrelated new table columns. That editorial redline is **not** a new experimental analysis and it does not modify notebook data or results.

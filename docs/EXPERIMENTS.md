@@ -1,36 +1,30 @@
-# Experiment inventory and implementation identity
+# Experiment index
 
-The studies are separate protocols. Naming them after notebook versions in a scholarly manuscript is discouraged; these filenames are purely code-location aids.
+Each notebook is a distinct study with its own configuration, input requirements and endpoint. The filenames retain their original identifiers for reproducibility.
 
-| Code notebook | Target setting | Key finding | Identity |
-|---|---|---|---|
-| `01_independent_calibration_transfer.ipynb` | Official ArguAna/SciDocs test; exploratory counseling transfer | Frozen pooled local-only test did not confirm private benefit | Later pre-dense supervised extension |
-| `02_counseling_matched_budget.ipynb` | MentalChat16K, 50% dense budget, local and placebo controls | Some positive weaker controls; BM25-margin/local-ridge stronger | Later pre-dense supervised extension |
-| `03_medical_faq_source_replay.ipynb` | MedQuAD publishing sources and localhost serving | Peer signal vs selected controls; no benefit over strong local baseline | Later pre-dense supervised extension |
-| `04_privacy_utility_coldstart.ipynb` | MedQuAD one-label calibration, epsilons 0.5/1/2/4/8, 0-10 labels | Positive within-study calibration MSE; alpha=0 at decision endpoint | Later pre-dense supervised extension |
-| `05_scientific_evidence_heldout_calibration.ipynb` | QASPER paper-disjoint within-paper evidence, one-label epsilon=4 | Frozen private-versus-local and alignment tests fail; no retrieval gain | Later supervised extension, not zero-shot or original width gate |
-| Historical original-controller sources (not bundled) | Earlier prototype components | Research archives are retained privately and are not part of this source release | Reproduction requires separately authorized originals |
+| Notebook | Study | Endpoint or scope |
+|---|---|---|
+| [Notebook 01](../notebooks/current/01_independent_calibration_transfer.ipynb) | Low-label calibration transfer | Calibration error and source transfer |
+| [Notebook 02](../notebooks/current/02_counseling_matched_budget.ipynb) | Matched counseling retrieval | Matched dense-call decisions |
+| [Notebook 03](../notebooks/current/03_medical_faq_source_replay.ipynb) | Medical FAQ retrieval | Publisher-source routing and serving |
+| [Notebook 04](../notebooks/current/04_privacy_utility_coldstart.ipynb) | Privacy and local-label sensitivity | Message privacy/utility trade-offs |
+| [Notebook 05](../notebooks/current/05_scientific_evidence_heldout_calibration.ipynb) | Scientific evidence calibration | Paper-disjoint QASPER evaluation |
+| [Notebook 06](../notebooks/current/06_direct_scalar_reviewer_proofing.ipynb) | Scalar message comparison | Direct scalar versus multi-coordinate summaries |
+| [Notebook 07](../notebooks/current/07_cqadupstack_source_builder.ipynb) | CQADupStack source construction | Deterministic reduced candidate pools |
+| [Notebook 08](../notebooks/current/08_query_conditional_retrieval.ipynb) | Query-conditional retrieval | Table 6 supervised pre-dense experiment |
+| [Notebook 09](../notebooks/current/09_multilingual_full_corpus_transfer.ipynb) | Multilingual transfer | Full-corpus MIRACL evaluation |
+| [Notebook 10](../notebooks/current/10_english_compatibility_transfer.ipynb) | English donor compatibility | Full-corpus LoTTE evaluation |
+| [Notebook 11](../notebooks/current/11_federated_answerability_verification.ipynb) | Federated answerability verification | A separate gradient-based task |
+| [Notebook 12](../notebooks/current/12_private_peer_incremental_retrieval.ipynb) | Private-peer incremental retrieval | Conditional fixed-quota decisions |
+| [Notebook 13](../notebooks/current/13_query_conditional_federated_learning.ipynb) | Query-conditional federated learning | Multi-round decision learner |
+| [Notebook 14](../notebooks/current/14_guarded_federated_sampler_corrected.ipynb) | Guarded federated fallback | Fallback and peer-model selection |
+| [Notebook 15](../notebooks/current/15_reviewer2_postdense_aggregation_stress.ipynb) | Post-dense stress study | Width direction, aggregation and imbalance |
+| [Notebook 16](../notebooks/current/16_later_october_controller_attribution.ipynb) | Controller attribution | Fixed-weight historical action replay |
+| [Notebook 17](../notebooks/current/17_shared_neural_budget_sensitivity.ipynb) | Shared quota sensitivity | Global reranking-allocation budgets |
+| [Notebook 18](../notebooks/current/18_physical_tiers_measured_latency_SCIFACT_SPLIT_FIXED.ipynb) | Physical serving paths | BM25, hybrid and neural reranking |
+| [Notebook 19](../notebooks/current/19_reviewer1_percentile_and_donor_size_retrospective.ipynb) | Percentile and donor-size sensitivity | Retrospective threshold and public-size factors |
+| [Notebook 20](../notebooks/current/20_reviewer1_from_scratch_five_beir_donor_attack.ipynb) | Donor-message and serving sensitivity | Full-corpus retrieval and measured stages |
 
-The original post-dense gate uses bootstrap dense-score width and reciprocal-rank-fusion smoothing. It has no pre-dense cost-saving property. New extensions predict the value of executing BM25-only versus dense retrieval using sparse-side features. They must **not** be pooled as one identical algorithm and have different privacy release mechanisms.
+Notebook 08 is the main source-to-retrieval Table 6 reconstruction. Its ready-to-run Kaggle wrapper is [here](../notebooks/reproduction/table6_verified_kaggle.ipynb). Notebooks 15, 16, 17 and 19 require the external numerical inputs described in [Data access](DATA_ACCESS.md). Other notebooks document their own acquisition and configuration requirements.
 
-No human validation or annotation workflows are included as a required step.
-
-
-## Retrospective post-dense stress analysis (retrospective)
-
-The single new notebook in this release assesses bootstrap width direction and QPP alternatives, weighted and robust percentile priors, synthetic donor imbalance, one ideal DP mean-plus-percentile release, manipulated-client prior sensitivity and exact-quota ordering invariance. It is a reanalysis of existing numerical traces with a different local/global blend from the original controller. It does not provide new independent validation, nor does it validate claims of avoided dense calls. See `docs/REVIEWER2_POST_DENSE_RETROSPECTIVE.md`.
-
-
-## Exploratory conditional extensions after the last manuscript snapshot
-
-The three notebooks numbered 12-14 each implement a different conditional decision policy. They retain unfavorable outcomes and are not independent successful replications of the original post-dense controller. See `docs/LATE_OCTOBER_EXPLORATORY_STUDIES.md` and the small aggregate result tables. The reviewer-specific stress notebook is now numbered 15.
-
-## Additional Oct 27 deadline audit sources
-
-- `16_later_october_controller_attribution.ipynb`: source-overlapping original-style controller attribution on later neural-reranker traces, archived fixed-weight action replay exact, federation minus local negative.
-- `17_shared_neural_budget_sensitivity.ipynb`: source-overlapping matched global rerank *count* sweeps; peer advantage unsupported; low-width-first diagnostic exploratory, not fresh validation.
-- `18_physical_tiers_measured_latency_SCIFACT_SPLIT_FIXED.ipynb`: new and separately executed BM25/hybrid/reranker serving path. On T4, matched 25% reranking reduces query-path time but random selection slightly exceeds width selection in nDCG. See `docs/OPTIONAL_REAL_PHYSICAL_TIERS.md`.
-
-## Post hoc percentile and donor sensitivity (24 October 2026)
-
-Notebook `19_reviewer1_percentile_and_donor_size_retrospective.ipynb` is an exploratory width-percentile/donor-count/simulated-size analysis. It reuses prior seven-source outcomes. Executed aggregate tables and a source/seed comparison check are distributed under `results/aggregated/r1_postreview_*.csv`. See `docs/REVIEWER1_RETROSPECTIVE_SENSITIVITY_OCT24.md`. It is not a retriever-training run, original-v6 verification, independent new non-IID split, or positive primary matched-budget result.
+Aggregate source-level results are in [results/aggregated/](../results/aggregated/). Separate serving-path aggregates are in [results/physical_tiers_20261023/](../results/physical_tiers_20261023/).

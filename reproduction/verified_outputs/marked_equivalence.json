@@ -1,6 +1,0 @@
-{
-  "status": "PASS",
-  "scope": "Accepted marked body equals clean body modulo whitespace, color groups and equivalent fraction bracing",
-  "clean_sha256": "7c359bf02de318af38851acd7dcb793932473d65d7b130b77813aeef12170507",
-  "marked_sha256": "d657b36e4105a70aa11abc68171f2fed42a3416dfe1a2d4b7a59238b9d6823f0"
-}

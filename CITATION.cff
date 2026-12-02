@@ -11,3 +11,5 @@ authors:
     given-names: Ali
   - family-names: Mzili
     given-names: Toufik
+license: Apache-2.0
+repository-code: "https://github.com/briouyaasmae/feduq"

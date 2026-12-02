@@ -1,0 +1,14 @@
+FedUQ research software
+Federated Calibration of Retrieval Decisions with Limited Local Supervision
+
+Research authors: Asmae Briouya, Hasnae Briouya, Ali Choukri and Toufik Mzili.
+
+The Apache-2.0 grant applies to original project software and associated
+original documentation only, to the extent the licensors have authority to grant it.
+It does not change ownership or grant rights to third-party datasets, relevance
+judgments, model weights, external libraries or other separately identified material.
+Those materials retain their own terms and notices. No third-party corpus, model
+checkpoint or withheld query-level result archive is included in this package.
+
+Please cite CITATION.cff when using this research. This citation request is not
+an additional condition on the Apache License. No warranty or endorsement is given.

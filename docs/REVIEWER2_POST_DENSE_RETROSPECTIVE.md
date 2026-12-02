@@ -17,3 +17,7 @@ This is a reproducible **within-benchmark reanalysis**, not independent source-l
 The `results/aggregated/reviewer2_*` tables are direct aggregate/subset copies of the uploaded experiment outputs. Protocol and action-hash records are under `results/protocols/reviewer2_*`. The journal evidence archive retains the full saved action traces and full report. The GitHub snapshot does not include raw question-level result archives, data provider texts, manuscript or reviewer response.
 
 The protocol hash is an internal lock for the analysis, not external preregistration. A separate small audit of the uploaded results archive found its 25 listed checksums consistent. Please run the notebook to independently reproduce on a supported Kaggle environment; the journal package does not claim it reproduced the original retrieval provider downloads from scratch.
+
+## Matched Table 5 attribution boundary — 2 December 2026
+
+The executed local/global blending coefficient for the separate matched historical post-dense Table 5 comparison was not recovered from the supplied source/output record. Neither the written min(1,n/30) rule nor the later fixed 0.5 neural-replay rule can be attributed to that table. This limit is explicit in the manuscript and Supplementary Table S30.

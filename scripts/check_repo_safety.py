@@ -22,4 +22,4 @@ for p in root.rglob('*'):
 print('PASS: source-only notebooks, no forbidden data archives; notebooks:',len(notebooks))
 assert not any((root/'results'/'physical_tiers_20261023'/n).exists() for n in (
   'LOCKED_TEST_DECISIONS.csv','PER_QUERY_MEASURED_SERVING_LATENCY.csv','QUERY_NDCG10.csv','QUERY_WIDTHS.csv','RERANK_POTENTIAL_OUTCOMES_TIMING.csv','TIMED_RETRIEVAL_STAGES.csv')), 'Restricted physical query-level data included'
-print('NOTE: coauthor license consent, dataset redistribution terms, privacy and code review still block a public push.')
+print('NOTE: Apache-2.0 applies to original project software; excluded datasets, models and private numerical inputs retain their own terms.')

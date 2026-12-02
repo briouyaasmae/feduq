@@ -1,4 +1,4 @@
-# Third-party dataset redistribution review — publication blocked
+# Third-party dataset redistribution — excluded inputs
 
 The seven-source post-dense evidence reuses **ArguAna, CounselChat, MentalChat16K,
 NFCorpus, SciDocs, SciFact and SQuAD** retrieval records.
@@ -17,7 +17,7 @@ archive reuses historical CounselChat, MentalChat16K and Merged experiments.
 - Neither a suitable per-source rights ledger nor explicit redistribution grants
   have been confirmed for all underlying sources in this release.
 
-## Current decision
+## Continuing data boundary
 
 Do NOT publish the privately held numeric ZIPs, per-query graded retrieval traces,
 source-level hashed query tables, or reconstructed source text. Public-source
@@ -33,3 +33,7 @@ version, permitted modifications/redistribution, attribution and license notice
 requirements, and whether any derived qrels/outputs are restricted. Obtain legal
 or institutional review where uncertain. Do not infer permission from Hugging
 Face badges where the upstream primary terms disagree.
+
+## Software release update — 2 December 2026
+
+The original project source and documentation are now author-authorized under Apache-2.0. The restrictions above concern excluded third-party datasets and query-level payloads, not a pending project code-license decision. No independent blanket dataset-rights clearance is asserted.

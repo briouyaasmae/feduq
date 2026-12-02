@@ -1,0 +1,26 @@
+FedUQ — returned Kaggle reproduction audit
+Audit date: 2 December 2026
+
+RESULT: PASS — Table 6 reproduced to numerical precision.
+
+An independent local recalculation from the returned query/action records and policy metrics confirms the notebook's STRICT_MATCH verdict. This recalculation used the previously retained reference CSV and local verification code, rather than executing scripts from the returned ZIP.
+
+CQADupStack supervised method nDCG@10: 0.6223835853388454 (reported: 0.62238).
+BM25 ensemble comparison:
+  Exact two-sided source-level p: 0.015625.
+  Holm adjustment within the five CQADupStack comparisons: 0.03125 (reported: 0.0313).
+  Holm adjustment across ten comparisons over both datasets: 0.09375.
+
+Coverage: 115,140 query-policy records and 510 source/seed/policy means checked. All ten primary comparisons and both Holm correction families match. The maximum difference across archived and fresh source/policy means is 2.220446049250313e-16, consistent with floating-point rounding.
+
+Integrity: all 50 outer manifest entries and 23 inner output-manifest entries match their recorded file sizes and SHA-256 hashes. The nested results archive matches the separately packaged results. The original experiment source is byte-identical to the retained snapshot.
+
+Recorded execution: Python 3.13.16, PyTorch 2.11.0+cu130, CUDA build 13.0, Tesla T4; five seeds 17, 23, 41, 59 and 83. CQADupStack uses nine evaluation communities with stats reserved for development; MedQuAD uses eight evaluation sources with 3_GHR_QA reserved for development.
+
+Source distinction: this returned run downloaded and verified the ORIGINAL 5,343,728,040-byte CQADupStack archive. It does not validate the Hugging Face v3 transport. The run also rebuilt MedQuAD from the pinned source archive. There is no need to repeat a successful run solely to establish the Table 6 numerical result; testing the alternate download route is a separate task.
+
+Meaning for submission: this resolves the outstanding full neural rerun check for the Table 6 numerical claims. It does not by itself establish that every manuscript/editorial requirement is met. Keep the original run bundle with the revision's reproduction materials and document the actual environment and command.
+
+Scientific limits remain: retrospective reduced-corpus reproduction is not independent external validation, full-corpus evaluation or measured serving-latency evidence. The public-seeded messages do not establish private deployment; the ideal mechanism's conditional privacy scope and composition must remain explicit.
+
+Returned bundle SHA-256: f9e72de88d440d5dbf5dd55dacf2a55c49f31226bd303310826de0b140cccb76

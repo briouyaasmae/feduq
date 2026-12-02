@@ -11,4 +11,4 @@ New versus the archived October 24 cold-start repository snapshot:
 
 To verify run `python scripts/check_repo_safety.py` and `python scripts/verification/verify_r1_sensitivity.py`.
 
-**Public-push blocker:** four-author code-license agreement, dataset-rights/privacy review, and DOI/repository URL selection remain pending. The source-only notebooks 15/16/17/19 have been sanitized to require authorized external numerical ZIP inputs, and query-level physical serving CSVs withheld. Do not announce this repository as publicly licensed until its LICENSE is set.
+**Historical licensing status (superseded 2 December 2026):** Apache-2.0 has now been authorized and applied. Raw/privately held third-party datasets and query-level archives remain excluded; see docs/LICENSING.md.

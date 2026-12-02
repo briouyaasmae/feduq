@@ -1,0 +1,7 @@
+{
+  "outer_entries_checked": 50,
+  "inner_output_hashes_checked": 23,
+  "nested_archive_matches_loose_results": true,
+  "original_source_byte_identical": true,
+  "bundle_sha256": "f9e72de88d440d5dbf5dd55dacf2a55c49f31226bd303310826de0b140cccb76"
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "scope": "17 archived source means; 10 exact source-level contrasts and both Holm families. No per-query/model replay.",
+  "CQADupStack_private_mean": 0.6223835853388454,
+  "ensemble_raw_p": 0.015625,
+  "holm_within": 0.03125,
+  "holm_across": 0.09375,
+  "aggregate_input_sha256": "e09e4c25a494e80501519cfb9d273e63399c4132c26febac04b296d5aaf5506d"
+}

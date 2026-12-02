@@ -1,0 +1,13 @@
+{
+  "scope": "Synthetic mathematical/implementation checks; no real benchmark re-execution",
+  "checks": {
+    "stable_ties_even_odd_empty_batches": "PASS",
+    "sensitivity_bound_attained_and_noise_allocation": "PASS",
+    "subject_disjoint_five_label_selection": "PASS",
+    "manuscript_ridge_equation_matches_original_primary_outputs": "PASS",
+    "original_primary_predictions_and_actions_invariant_to_receiver_test_outcomes": "PASS on synthetic subject-disjoint data",
+    "all_policies_matched_integer_quota_on_synthetic_pipeline": "PASS"
+  },
+  "synthetic_policy_metric_rows": 1260,
+  "synthetic_query_policy_rows": 21780
+}

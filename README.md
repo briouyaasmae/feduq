@@ -1,4 +1,38 @@
-# Federated Calibration of Retrieval Decisions with Limited Local Supervision
+# FedUQ reproducibility repository
+
+## Verified Table 6 reproduction — 2 December 2026
+
+Run `notebooks/reproduction/table6_verified_kaggle.ipynb` in Kaggle with Internet and a GPU, then Run All. The successful recorded run used the original public CQADupStack and pinned MedQuAD archives plus the pinned MiniLM model. The CQADupStack archive is approximately 5.34 GB; model and package downloads are additional. A full rerun rebuilt neural and lexical retrieval and matched the archived Table 6 results.
+
+Independent local checks confirmed 115,140 query-policy records, 510 source/seed/policy means and all ten primary comparisons under both Holm families. CQADupStack nDCG@10 is 0.6223835853388454, raw ensemble p=0.015625, within-dataset Holm p=0.03125 and across-dataset Holm p=0.09375. The largest source/policy difference is 2.220446049250313e-16. See `reproduction/verified_kaggle_run_2026-12-02/` for source-level results, receipts, actual environment and dependency freeze.
+
+Offline aggregate check, from the repository root:
+
+```sh
+python reproduction/reproduce_table6.py
+```
+
+Full query/action verification after generating a fresh run:
+
+```sh
+python reproduction/verify_fresh.py PATH_TO_NEURAL_RESULTS results/aggregated/coldstart_source_means.csv CHECKS
+```
+
+The journal review package contains the complete fresh numerical archive. This GitHub package deliberately contains code, source-level aggregate results and verification receipts; it does not contain that query-level archive, raw datasets, qrels, corpus text, model weights, manuscript PDFs, response letters or editorial correspondence. Historical restricted trace inputs remain separately authorized. A reader can regenerate notebook 08's fresh results from its public source downloads. Historical audit receipts preserve the scope of the checks done at their original time; the new rerun receipts establish the subsequent full reproduction.
+
+This is retrospective reduced-corpus reproduction, not a new independent dataset evaluation, full-corpus leaderboard result, measured latency study or privacy guarantee for public-seeded messages. No controlled bootstrap-count sensitivity experiment was added. No historical Git commit or environment lock is invented.
+
+## License
+
+Original project software and accompanying original documentation are licensed under
+[Apache-2.0](LICENSE). See [NOTICE](NOTICE) and [licensing scope](docs/LICENSING.md).
+The submitting author confirmed authorization from coauthors and relevant rights
+holders on 2 December 2026. Third-party data, models and dependencies retain their
+own terms; no raw corpus, model checkpoint or private query-level archive is bundled.
+
+---
+
+ Federated Calibration of Retrieval Decisions with Limited Local Supervision
 
 FedUQ-Router research source and numerical reproduction materials.
 
@@ -68,7 +102,7 @@ The nineteenth notebook (`notebooks/current/19_reviewer1_percentile_and_donor_si
 
 ## Safety, availability and license
 
-`python scripts/check_repo_safety.py` checks for nonempty notebook outputs and disallowed binary data artifacts. Review all code and dataset redistribution terms before a public push; CI is not a credential or source-license audit. All four coauthors must approve one code license; the packaged snapshot grants none (see `LICENSE_DECISION_REQUIRED.md`).
+`python scripts/check_repo_safety.py` checks for nonempty notebook outputs and disallowed binary data artifacts. Review all code and dataset redistribution terms before a public push; CI is not a credential or source-license audit. Apache-2.0 was authorized and applied on 2 December 2026; see `LICENSE` and `docs/LICENSING.md`.
 
 ## Separate measured serving feasibility (executed 23 October 2026)
 
@@ -76,15 +110,24 @@ The separate eighteenth notebook was run with real SciFact/NFCorpus, Tesla T4, 1
 
 ## Public-release gate: not yet approved
 
-**Do not push this repository publicly until all four authors approve a code license and the dataset-rights review is complete.** No `LICENSE` has been added or assumed. Third-party numeric benchmark payloads in notebooks 15, 16, 17, 19 and the measured-serving query-level files have been removed. The analysis code, SHA-256 checks and aggregate tables remain. See `docs/PRIVATE_NUMERICAL_INPUTS.md`, `LICENSE_DECISION_REQUIRED.md` and `docs/PUBLIC_RELEASE_CHECKLIST.md`.
+**Release scope:** Apache-2.0 applies to the original project software and original documentation. Third-party numeric benchmark payloads in notebooks 15, 16, 17, 19 and the measured-serving query-level files remain excluded. Analysis code, SHA-256 checks and aggregate tables are included. See `docs/PRIVATE_NUMERICAL_INPUTS.md`, `docs/LICENSING.md` and `docs/PUBLIC_RELEASE_CHECKLIST.md`.
 
 
 ## New from-scratch Reviewer 1 follow-up (26 October 2026)
 
-Notebook 20 **does not require Kaggle input files**. It downloads five BEIR collections and the public pretrained models itself, runs independent full-corpus retrieval, simulates bounded donor-message changes, and measures separate MS MARCO reranker stages. It is an exploratory sensitivity test, not an original controller replication, security guarantee or five-*label* calibration success. The honest size-weighted policy trails fixed RRF10, while matched random reranking outperforms width-based selection. Publicly distributable aggregate tables are in `results/aggregated/r1_fresh_*.csv`; query-level results are excluded pending source-dataset licensing. See [protocol and findings](docs/REVIEWER1_FRESH_BEIR_ATTACK_AND_LATENCY_OCT26.md). The repository still has **no author-approved LICENSE**.
+Notebook 20 **does not require Kaggle input files**. It downloads five BEIR collections and the public pretrained models itself, runs independent full-corpus retrieval, simulates bounded donor-message changes, and measures separate MS MARCO reranker stages. It is an exploratory sensitivity test, not an original controller replication, security guarantee or five-*label* calibration success. The honest size-weighted policy trails fixed RRF10, while matched random reranking outperforms width-based selection. Publicly distributable aggregate tables are in `results/aggregated/r1_fresh_*.csv`; query-level results are excluded pending source-dataset licensing. See [protocol and findings](docs/REVIEWER1_FRESH_BEIR_ATTACK_AND_LATENCY_OCT26.md). Apache-2.0 was subsequently authorized and applied on 2 December 2026.
 
 ## Manuscript revision and marked changes (26 October 2026)
 
-The **journal submission archive is separate** from this public-source candidate and contains a real LaTeX `latexdiff` redline computed against the original manuscript with SHA-256 `94cb2c77ee7028df4c6a95562c2dea3cf92b090ca0f990be4f51765148ee1713`. This repository deliberately does not contain the original paper, revised journal documents, exact raw diffs or private editorial correspondence. The research notebooks and aggregate results are unchanged by the editorial redline update; GitHub publication still requires all coauthors to approve a code license and the data-rights review to be completed.
+The **journal submission archive is separate** from this public-source candidate and contains a LaTeX/PDF redline against the supplied preceding revised manuscript. This repository deliberately does not contain the original paper, revised journal documents, exact raw diffs or private editorial correspondence. The research notebooks and aggregate results are unchanged by the editorial redline update; The current source release is authorized under Apache-2.0; withheld third-party inputs remain outside its scope.
 
 For precise code/data availability and the four private-trace dependencies, see [availability notes](docs/AVAILABILITY_AND_RESTRICTED_REPRODUCTION.md).
+
+
+## Reviewer 2 reproducibility revision (2 December 2026)
+
+Run `python reproduction/reproduce_table6.py` from this repository root to verify the published source aggregates, the 0.6223835853 CQADupStack mean, and the 0.03125 / 0.09375 Holm corrections. This offline check uses the standard library. Its receipt is in `reproduction/verified_outputs/`. It does not replay the original query-level retrieval computation.
+
+Run `python reproduction/run_table6_from_scratch.py --output-dir RUN` to execute the content-checked original notebook code with the same settings and a chosen output directory. Install notebook dependencies first and allow the pinned public dataset/model downloads. This also executes the original secondary studies. No historical environment lock was supplied; this is a source reconstruction route, not a guaranteed bit-identical hardware replay. The complete 2 December 2026 Kaggle neural/lexical rerun and independent verification are documented at the top of this README; this paragraph originally described the earlier source-reconstruction stage.
+
+`reproduction/table6_provenance.json` records the exact original notebook/code hashes and configuration. The supplied ZIP contains no Git history, so no commit hash is asserted. The protected message is seven noisy feature--gain cross-products; the public feature Gram matrix is additional side information. The top-half decision requires all scores in the evaluation batch. The separately held query-level archive and other historical trace inputs are not bundled.

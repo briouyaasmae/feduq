@@ -1,0 +1,11 @@
+{
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "torch": "2.11.0+cu130",
+  "cuda_build": "13.0",
+  "gpu": "Tesla T4",
+  "tf32_matmul": false,
+  "float32_matmul_precision": "highest",
+  "original_code_sha256": "9217ab55b9df0720c3dadb3eb9e52df97127f32ce3e0d942e58d77898a19708c",
+  "note": "Core dependencies selected for this reconstruction; not a recovered historical environment. GPU 0 is used."
+}

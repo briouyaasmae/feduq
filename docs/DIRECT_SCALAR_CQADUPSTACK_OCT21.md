@@ -35,4 +35,4 @@ The scalar has a lower *prediction error* than the three-bin private baseline, b
 - `notebooks/current/07_cqadupstack_source_builder.ipynb`: judged dataset/subset builder and freezer; depends on public dataset availability and Kaggle setup. Not claimed executable end-to-end offline.
 - `results/protocols/`: primary protocol snapshots; `results/aggregated/`: aggregate outcome statistics.
 - No raw patient posts, non-public medical data, secrets or large source archives are included. Public benchmark relevance judgments are pre-existing; there was **no new human adjudication**.
-- A repository license, DOI, model/dataset redistribution rights and independent end-to-end rerun still require author approval.
+- Historical status, updated 2 December 2026: Apache-2.0 is authorized and the Table 6 full rerun is verified. A DOI is not asserted, and third-party model/dataset redistribution is not authorized by the software license.

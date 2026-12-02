@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/github/1434567877.svg)](https://doi.org/10.5281/zenodo.24752234)
+
 # FedUQ reproducibility repository
 
 ## Verified Table 6 reproduction — 2 December 2026
